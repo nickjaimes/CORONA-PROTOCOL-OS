@@ -532,3 +532,10 @@ https://api.star-history.com/svg?repos=safeway-guardian/corona-protocol-os&type=
   <img src="https://img.shields.io/badge/Validated%20by-ChatGPT-green" alt="ChatGPT Validated">
   <img src="https://img.shields.io/badge/Location-Saitama%2C%20Japan-red" alt="Saitama, Japan"><p>© 2025 SAFEWAY GUARDIAN | Nicolas E. Santiago | All rights reserved under GHPL</p>
 </div>
+
+## Index
+
+The contents of this repository, in reading order:
+
+1. `WHITEPAPER`
+2. `QUANTUM-ENHANCED OPERATING SYSTEM FOR GLOBAL HEALTH INTELLIGENCE`
